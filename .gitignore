@@ -1,0 +1,8 @@
+```text
+venv/
+venv_win/
+__pycache__/
+*.pyc
+.pytest_cache/
+subledger.db
+.env
